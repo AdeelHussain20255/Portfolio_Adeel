@@ -71,8 +71,19 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Contact Button */}
-          <div className="hidden md:block">
+          {/* Action Buttons */}
+          <div className="hidden md:flex items-center gap-4">
+            <MagneticButton>
+              <a
+                href="/Adeel_Hussain_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className="px-6 py-2.5 rounded-full border border-text-main/20 hover:border-accent hover:bg-accent/10 text-text-main font-semibold text-sm tracking-wider uppercase transition-all duration-300"
+              >
+                Download CV
+              </a>
+            </MagneticButton>
             <MagneticButton>
               <a
                 href="#contact"
@@ -136,12 +147,21 @@ export default function Navbar() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: navLinks.length * 0.1, duration: 0.5 }}
-              className="mt-6"
+              className="mt-6 flex flex-col gap-4 items-center"
             >
+              <a
+                href="/Adeel_Hussain_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                download
+                className="px-8 py-3 rounded-full border border-text-main/20 hover:border-accent hover:bg-accent/10 text-text-main font-semibold text-lg tracking-wider uppercase inline-block text-center transition-all duration-300 w-48"
+              >
+                Download CV
+              </a>
               <a
                 href="#contact"
                 onClick={(e) => handleLinkClick(e, '#contact')}
-                className="px-8 py-3 rounded-full bg-accent text-text-main font-semibold text-lg tracking-wider uppercase inline-block border border-accent/20"
+                className="px-8 py-3 rounded-full bg-accent text-text-main font-semibold text-lg tracking-wider uppercase inline-block text-center border border-accent/20 w-48"
               >
                 Let&apos;s Talk
               </a>
